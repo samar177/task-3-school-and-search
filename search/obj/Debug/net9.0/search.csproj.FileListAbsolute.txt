@@ -1,0 +1,15 @@
+E:\c#\oop task library\search\bin\Debug\net9.0\search.exe
+E:\c#\oop task library\search\bin\Debug\net9.0\search.deps.json
+E:\c#\oop task library\search\bin\Debug\net9.0\search.runtimeconfig.json
+E:\c#\oop task library\search\bin\Debug\net9.0\search.dll
+E:\c#\oop task library\search\bin\Debug\net9.0\search.pdb
+E:\c#\oop task library\search\obj\Debug\net9.0\search.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\oop task library\search\obj\Debug\net9.0\search.AssemblyInfoInputs.cache
+E:\c#\oop task library\search\obj\Debug\net9.0\search.AssemblyInfo.cs
+E:\c#\oop task library\search\obj\Debug\net9.0\search.csproj.CoreCompileInputs.cache
+E:\c#\oop task library\search\obj\Debug\net9.0\search.sourcelink.json
+E:\c#\oop task library\search\obj\Debug\net9.0\search.dll
+E:\c#\oop task library\search\obj\Debug\net9.0\refint\search.dll
+E:\c#\oop task library\search\obj\Debug\net9.0\search.pdb
+E:\c#\oop task library\search\obj\Debug\net9.0\search.genruntimeconfig.cache
+E:\c#\oop task library\search\obj\Debug\net9.0\ref\search.dll

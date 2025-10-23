@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\c#\\oop task library\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23A6223C-B9FB-4256-8F77-78CE5F9EA994}|school\\school.csproj|e:\\c#\\oop task library\\school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23A6223C-B9FB-4256-8F77-78CE5F9EA994}|school\\school.csproj|solutionrelative:school\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB24A902-48DF-4944-A271-F3884E05389C}|search\\search.csproj|e:\\c#\\oop task library\\search\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB24A902-48DF-4944-A271-F3884E05389C}|search\\search.csproj|solutionrelative:search\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\c#\\oop task library\\search\\Program.cs",
+              "RelativeDocumentMoniker": "search\\Program.cs",
+              "ToolTip": "E:\\c#\\oop task library\\search\\Program.cs",
+              "RelativeToolTip": "search\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-23T14:06:01.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\c#\\oop task library\\school\\Program.cs",
+              "RelativeDocumentMoniker": "school\\Program.cs",
+              "ToolTip": "E:\\c#\\oop task library\\school\\Program.cs",
+              "RelativeToolTip": "school\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAO4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T20:21:43.355Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
